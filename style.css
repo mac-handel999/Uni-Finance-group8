@@ -1,0 +1,60 @@
+/* General Styling */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #F9FAFB;
+    color: #1F2937;
+    margin: 0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #1E3A8A;
+    color: white;
+}
+
+/* Language Selector */
+.language-selector button {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+}
+.language-selector button.active {
+    background-color: #0891B2;
+    color: white;
+}
+
+/* Main Content & Navigation */
+#welcome-screen {
+    text-align: center;
+    padding: 2rem;
+}
+
+#main-nav button {
+    display: block;
+    width: 80%;
+    margin: 1rem auto;
+    padding: 1rem;
+    font-size: 1.1rem;
+    background-color: #1E3A8A;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Chat Interface */
+.chat-bubble {
+    background-color: #E5E7EB;
+    padding: 0.8rem;
+    border-radius: 15px;
+    margin-bottom: 0.5rem;
+    max-width: 80%;
+}
+
+.hidden {
+    display: none;
+}
